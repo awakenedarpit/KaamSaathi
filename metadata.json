@@ -1,0 +1,6 @@
+{
+  "name": "KaamSaathi",
+  "description": "Voice-first AI business assistant for Bharat — Bolo. Samjho. Kaam Ho Gaya.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
